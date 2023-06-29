@@ -1,0 +1,2 @@
+In Notes gibt es technisch gesehen, die Möglichkeit Recall für Mails einzurichten. Das ist auf den Domino Servern aus rechtlichen Gründen nicht freigeschalten.
+Ab Notes 12 kann man Mails auch zeitversetzt senden.
