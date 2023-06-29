@@ -1,0 +1,1 @@
+9.1.2.7 DO ITK  Die automatische Weiterleitung von E-Mails ist aus Sicherheitsgründen nicht gestattet. Ausnahmen sind mit der/dem Datenschutzbeauftragten und dem EB IT abzustimmen.
