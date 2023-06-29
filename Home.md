@@ -1,6 +1,6 @@
 # HCL Notes 
 
-Informationen zu HCL Notes
+## Informationen zu HCL Notes
 
 [Informationen zu HCL Email](https://github.com/tguiheen/FirstRepository/wiki/HCL-Email)
 
