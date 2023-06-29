@@ -1,2 +1,2 @@
-## * Email
-## * Sametime
+## * HCL Email
+## * HCL Sametime
